@@ -1,0 +1,14 @@
+﻿flask
+flask-cors
+flask-socketio
+requests
+beautifulsoup4
+PyMuPDF
+opencv-python
+Pillow
+numpy
+python-dotenv
+transformers
+sentence-transformers
+torch
+tensorflow
